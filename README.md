@@ -102,7 +102,9 @@ Setup takes 5 to 15 minutes on a guided page, in English, Serbian or Portuguese 
    answer gets). With TorBox, paste your TorBox API key (the simplest way: the addon then
    finds your video in your own TorBox account, whichever stream addon you play from) or
    your stream addon's link: one of the two is needed to install.
-4. Install in Stremio with one click (or copy the link).
+4. Install in Stremio with one click (or copy the link). Using AIOStreams? You can add it inside
+   AIOStreams instead, with "Add by URL" under Addons; the step lists every click, including
+   reinstalling AIOStreams afterwards. Add it in one place only, or every subtitle shows twice.
 5. Set Stremio's default subtitle language, so the top subtitle turns on by itself.
 
 ![The setup page](pictures/welcome.png)

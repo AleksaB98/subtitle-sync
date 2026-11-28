@@ -48,7 +48,7 @@ test("ordinary posts are left alone", () => {
   const text = [
     "Episode 3 of tt11605032 is out of sync by about 2 seconds on Stremio for Android TV.",
     "Support code 4249-0877-FD09, file hash 8e245d9679d31e12, commit 3399008c1f0a3b4e5d6c7b8a9f0e1d2c3b4a5f6e.",
-    "See https://subtitlesync.stream/help and https://github.com/AleksaB98/subtitle-sync-for-stremio/discussions/12",
+    "See https://subtitlesync.stream/help and https://github.com/AleksaB98/subtitle-sync/discussions/12",
     "and https://www.opensubtitles.com/en/consumers for the key page.",
     "Antidisestablishmentarianismantidisestablishment is a long word.",
   ].join("\n");
@@ -59,7 +59,7 @@ test("the note names the author and what was removed", () => {
   const note = noteFor("someone", [{ kind: "link", match: "x" }, { kind: "key", match: "y" }]);
   assert.match(note, /^@someone, your post had a link with your setup in it and a key/);
   assert.ok(!note.includes("—"));
-  assert.match(note, /The rules: https:\/\/github\.com\/AleksaB98\/subtitle-sync-for-stremio\/blob\/main\/CODE_OF_CONDUCT\.md$/);
+  assert.match(note, /The rules: https:\/\/github\.com\/AleksaB98\/subtitle-sync\/blob\/main\/CODE_OF_CONDUCT\.md$/);
 });
 
 test("links to a listed site or file for getting videos are removed, with or without https://, whatever the domain ends in", () => {

@@ -24,5 +24,5 @@ body:
     attributes:
       label: Rules
       options:
-        - label: My post follows [the rules](https://github.com/AleksaB98/subtitle-sync-for-stremio/blob/main/CODE_OF_CONDUCT.md).
+        - label: My post follows [the rules](https://github.com/AleksaB98/subtitle-sync/blob/main/CODE_OF_CONDUCT.md).
           required: true

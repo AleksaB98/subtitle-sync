@@ -7,7 +7,7 @@
 // (`node --test .github/guard/patterns.test.mjs`).
 const EMPTY = { piracySites: [], piracyLinks: [], referralLinks: [], tradingPhrases: [], flagWords: [] };
 const RULES = { ...EMPTY, ...JSON.parse(process.env.GUARD_RULES || "{}") };
-export const RULES_URL = "https://github.com/AleksaB98/subtitle-sync-for-stremio/blob/main/CODE_OF_CONDUCT.md";
+export const RULES_URL = "https://github.com/AleksaB98/subtitle-sync/blob/main/CODE_OF_CONDUCT.md";
 
 const escape = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
 const NOT_LINK = "[^\\s<>()\\[\\]\"'`]";

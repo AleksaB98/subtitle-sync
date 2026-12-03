@@ -64,6 +64,16 @@ subtitle per language, the best one found, instead of all of them. If it cannot 
 you pick it, the next best is tried for you, up to three more. Where nothing can be compared with
 your video, all of them are still shown, so you can try another by eye.
 
+Two more questions under Advanced:
+
+- **Forced subtitles.** "Which lines do you want subtitled?" can be set to only the parts spoken in another
+  language and the signs on screen, for watching dubbed. The forced subtitle is timed through a full subtitle
+  in the same language, and shown only when that timing is sure. More: [forced subtitles in Stremio](https://subtitlesync.stream/stremio-forced-subtitles)
+  ([srpski](https://subtitlesync.stream/sr/forced-titlovi), [português](https://subtitlesync.stream/pt-br/legendas-forcadas-stremio)).
+- **Sound descriptions (SDH).** By default, a subtitle made for the deaf and hard of hearing is shown without
+  its sound notes, such as [DOOR CREAKS], and the names in front of lines. Choose "Yes (SDH)" to get those
+  subtitles first, as written.
+
 ![What you see in Stremio's subtitle menu](pictures/menu.png)
 
 | Where your video is | What the timing is lined up with |

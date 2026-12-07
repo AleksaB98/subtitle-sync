@@ -89,7 +89,7 @@ Two more questions under Advanced:
 - It does not write subtitles of its own: it finds ones people wrote in your language and fixes their timing.
   Only when none exists in your languages, it also offers one translated by machine from another language
   (opt-in, on step 2 of the setup page).
-- It cannot re-time a subtitle when there is nothing to compare it with; the menu then says so.
+- It cannot re-time a subtitle when there is nothing to go by; the menu then says so.
 - It cannot help in an app that does not say which file is playing: every subtitle then comes as uploaded, and the list says so. Only that app's developers can change it. Details: [which apps get synced subtitles](https://subtitlesync.stream/stremio-apps-synced-subtitles).
 
 ## Setting it up

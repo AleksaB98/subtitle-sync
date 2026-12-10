@@ -75,7 +75,7 @@ Two more questions under Advanced:
 
 | Where your video is | What you get |
 |---|---|
-| TorBox | The best timing. |
+| TorBox or Torrin | The best timing. |
 | Real-Debrid, AllDebrid, Premiumize, Debrid-Link | Timed for most popular films. These services forbid using your account from a server or from two places at once, so this addon never reads your file there. |
 | No debrid service | Timed for most popular films. |
 
@@ -104,7 +104,7 @@ Setup takes 5 to 15 minutes on a guided page, in English, Serbian or Portuguese 
    OpenRouter key (any AI model, free ones included) for machine translations; with several, choose which
    translates first.
 3. Say whether you use a debrid service (this answer is needed; the step says what each
-   answer gets). With TorBox, paste your TorBox API key (the simplest way) or
+   answer gets). With TorBox or Torrin, paste its API key (the simplest way) or
    your stream addon's link: one of the two is needed to install.
 4. Install in Stremio with one click (or copy the link). Using AIOStreams? You can add it inside
    AIOStreams instead, with "Add by URL" under Addons; the step lists every click, including

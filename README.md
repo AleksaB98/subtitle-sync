@@ -116,6 +116,10 @@ Setup takes 5 to 15 minutes on a guided page, in English, Serbian or Portuguese 
 ## Questions and help
 
 - Frequently asked questions and a contact form: https://subtitlesync.stream/help
+- Guides: [subtitles not showing](https://subtitlesync.stream/stremio-subtitles-not-showing),
+  [every language and its sites](https://subtitlesync.stream/stremio-subtitles-any-language),
+  [anime subtitles](https://subtitlesync.stream/stremio-anime-subtitles),
+  [Subtitle Sync inside AIOStreams](https://subtitlesync.stream/aiostreams-subtitles).
 - What is recorded about you, and for how long: https://subtitlesync.stream/privacy
 - Setup help, subtitle problems, suggestions and news in public: [Discussions](https://github.com/AleksaB98/subtitle-sync/discussions) here on GitHub, or the [Subtitle Sync Discord server](https://discord.gg/x2ca3UWTzk). Stuck setting it up? Setup help (#setup-help on Discord). Installed, but the subtitles are wrong? Subtitle problems (#subtitle-problems). Add your support code to your post, and never post your install link or a key: anyone could use your accounts with it, and a post that has one is removed. [The rules](CODE_OF_CONDUCT.md) hold in both places.
 

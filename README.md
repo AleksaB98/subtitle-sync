@@ -5,7 +5,7 @@
 Subtitle Sync finds subtitles in your language and times them to the exact file you are
 playing. It is a free subtitles addon for Stremio, Nuvio and
 other apps that load Stremio addons ([which apps work](https://subtitlesync.stream/stremio-apps-synced-subtitles)): subtitles come
-from OpenSubtitles, and from Titlovi.com, SubDL, SubSource, Subs.ro, AltyaziDB, Jimaku and TheSubtitleDB if you add them, and are lined
+from OpenSubtitles and, for TV shows, Gestdown (Addic7ed's TV subtitles), and from Titlovi.com, SubDL, SubSource, Subs.ro, AltyaziDB, Jimaku and TheSubtitleDB if you add them, and are lined
 up before the subtitle menu opens. The one that lines up goes on top of the menu. When no subtitle exists in
 any of your languages, it translates one with AI, free with your own Google Gemini key (no card) or with your
 own DeepL or OpenRouter key: [free AI subtitles for Stremio](https://subtitlesync.stream/stremio-ai-subtitles).
@@ -43,8 +43,8 @@ More: [Stremio subtitles out of sync? Why it happens and how to fix it](https://
 
 ## What it does
 
-1. Looks for subtitles in your languages on OpenSubtitles, which every install has, and on
-   Titlovi.com, SubDL, SubSource, for Romanian, Subs.ro, for Turkish, AltyaziDB, for Japanese (anime and dramas), Jimaku, and TheSubtitleDB if you add them, each with your own
+1. Looks for subtitles in your languages on OpenSubtitles, which every install has, on Gestdown for TV shows
+   (no key needed, on unless you untick it), and on Titlovi.com, SubDL, SubSource, for Romanian, Subs.ro, for Turkish, AltyaziDB, for Japanese (anime and dramas), Jimaku, and TheSubtitleDB if you add them, each with your own
    account or key.
 2. Times each one to your video: a fixed gap, a different speed and most different cuts are all handled.
 3. Shows in Stremio's subtitle menu how each subtitle was timed, so you know what you pick.
@@ -102,7 +102,7 @@ Setup takes 5 to 15 minutes on a guided page, in English, Serbian or Portuguese 
    SubSource, TheSubtitleDB or, for Romanian, Subs.ro, for Turkish, AltyaziDB and, for Japanese, Jimaku (free, each with its own key),
    and a free Gemini key, a DeepL key (a new DeepL account gets 1,000,000 characters once, no card) or an
    OpenRouter key (any AI model, free ones included) for machine translations; with several, choose which
-   translates first.
+   translates first. Gestdown, for TV shows, needs no key and is on unless you untick it.
 3. Say whether you use a debrid service (this answer is needed; the step says what each
    answer gets). With TorBox or Torrin, paste its API key (the simplest way) or
    your stream addon's link: one of the two is needed to install.
@@ -134,4 +134,4 @@ The addon is free and has no ads. Its server runs on donations. Thank you for yo
 ---
 
 Subtitle Sync is an independent project. It is not made by or connected to
-Stremio, Titlovi.com, OpenSubtitles, SubDL, SubSource, Subs.ro, AltyaziDB, TheSubtitleDB, Jimaku or any stream addon.
+Stremio, Titlovi.com, OpenSubtitles, Gestdown, SubDL, SubSource, Subs.ro, AltyaziDB, TheSubtitleDB, Jimaku or any stream addon.

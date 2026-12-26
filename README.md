@@ -10,7 +10,7 @@ up before the subtitle menu opens. The one that lines up goes on top of the menu
 any of your languages, it translates one with AI, free with your own Google Gemini key (no card) or with your
 own DeepL or OpenRouter key: [free AI subtitles for Stremio](https://subtitlesync.stream/stremio-ai-subtitles).
 
-**Set it up: https://subtitlesync.stream** (English) · **https://subtitlesync.stream/sr/** (srpski) · **https://subtitlesync.stream/pt-br/** (português)
+**Set it up: https://subtitlesync.stream** (English) · **https://subtitlesync.stream/sr/** (srpski) · **https://subtitlesync.stream/pt-br/** (português) · **https://subtitlesync.stream/es/** (español)
 
 <p align="center">
   <b>Free, with no ads.</b> If it helps you, you can support it:
@@ -27,6 +27,12 @@ own DeepL or OpenRouter key: [free AI subtitles for Stremio](https://subtitlesyn
 > Legenda atrasada ou adiantada? Veja [por que acontece e como sincronizar](https://subtitlesync.stream/pt-br/legenda-atrasada-stremio).
 > Sem legenda em português? Ele traduz uma com IA, grátis, com a sua própria chave do Gemini (ou com o DeepL ou o OpenRouter):
 > [legendas traduzidas com IA](https://subtitlesync.stream/pt-br/legendas-traduzidas-com-ia).
+
+> **En español:** Subtitle Sync encuentra subtítulos en tu idioma y los sincroniza con el
+> archivo exacto que estás viendo.
+> ¿Subtítulos atrasados o adelantados? Mira [por qué pasa y cómo sincronizarlos](https://subtitlesync.stream/es/subtitulos-desincronizados-stremio).
+> ¿No hay subtítulos en español? Subtitle Sync traduce unos con IA, gratis, con tu propia clave de Gemini (o con DeepL u OpenRouter):
+> [subtítulos con IA](https://subtitlesync.stream/es/subtitulos-con-ia-stremio).
 
 ![Subtitle Sync](pictures/preview-en.png)
 
@@ -51,7 +57,7 @@ More: [Stremio subtitles out of sync? Why it happens and how to fix it](https://
 4. When none of your languages has a subtitle, translates one with AI (Google Gemini with your own free key,
    DeepL or OpenRouter with your own key, or several in the order you choose).
    More: [free AI subtitles for Stremio](https://subtitlesync.stream/stremio-ai-subtitles)
-   ([srpski](https://subtitlesync.stream/sr/prevod-titlova-na-srpski), [português](https://subtitlesync.stream/pt-br/legendas-traduzidas-com-ia)).
+   ([srpski](https://subtitlesync.stream/sr/prevod-titlova-na-srpski), [português](https://subtitlesync.stream/pt-br/legendas-traduzidas-com-ia), [español](https://subtitlesync.stream/es/subtitulos-con-ia-stremio)).
 
 Chinese is two choices, Simplified (简体中文) and Traditional (繁體中文): each subtitle is put under the one its
 characters are written in, whatever the site filed it under, and Chinese-English ones are marked 中英双语.
@@ -66,7 +72,7 @@ Two more questions under Advanced:
 - **Forced subtitles.** "Which lines do you want subtitled?" can be set to only the parts spoken in another
   language and the signs on screen, for watching dubbed. The forced subtitle is timed to your video,
   and shown only when that timing is sure. More: [forced subtitles in Stremio](https://subtitlesync.stream/stremio-forced-subtitles)
-  ([srpski](https://subtitlesync.stream/sr/forced-titlovi), [português](https://subtitlesync.stream/pt-br/legendas-forcadas-stremio)).
+  ([srpski](https://subtitlesync.stream/sr/forced-titlovi), [português](https://subtitlesync.stream/pt-br/legendas-forcadas-stremio), [español](https://subtitlesync.stream/es/subtitulos-forzados-stremio)).
 - **Sound descriptions (SDH).** By default, a subtitle made for the deaf and hard of hearing is shown without
   its sound notes, such as [DOOR CREAKS], and the names in front of lines. Choose "Yes (SDH)" to get those
   subtitles first, as written.
@@ -94,7 +100,7 @@ Two more questions under Advanced:
 
 ## Setting it up
 
-Setup takes 5 to 15 minutes on a guided page, in English, Serbian or Portuguese (Brazil):
+Setup takes 5 to 15 minutes on a guided page, in English, Spanish, Serbian or Portuguese (Brazil):
 
 1. Pick your subtitle languages, in order.
 2. Add your OpenSubtitles account: its API key, username and password (required, free).

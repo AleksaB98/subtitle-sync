@@ -117,9 +117,9 @@ export function noteFor(author, found) {
       "",
       "Anyone who has that link or key can use your accounts through it. To be safe:",
       "1. Make new keys on the sites you use (OpenSubtitles, Gemini, TorBox and others) and delete the old ones.",
-      "2. Set up Subtitle Sync again with the new keys at https://subtitlesync.stream/configure, then uninstall the old one in Stremio.",
+      "2. Uninstall the old Subtitle Sync in your app, then set it up again with the new keys at https://subtitlesync.stream/configure.",
       "",
-      "To get help, your support code is all I need: in Stremio, open Addons, find Subtitle Sync and press its gear (Configure); the code is at the top. Never post your install link.",
+      "To get help, your support code is all I need: in Stremio, open Addons, find Subtitle Sync and press its gear (Configure). In Nuvio's phone app: Settings, Content & Discovery, Addons, Subtitle Sync, “Configure addon”. The code is at the top. Never post your install link.",
     );
   }
   lines.push("", `The rules: ${RULES_URL}`);

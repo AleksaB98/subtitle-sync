@@ -36,7 +36,7 @@ own DeepL or OpenRouter key: [free AI subtitles for Stremio](https://subtitlesyn
 
 ![Subtitle Sync](pictures/preview-en.png)
 
-This repository holds the addon's documentation, pictures and list of changes. The addon runs
+This repository holds the addon's documentation, its community rules and pictures. The addon runs
 at the address above; there is nothing to install from here.
 
 ## Why subtitles run early or late
@@ -50,31 +50,35 @@ More: [Stremio subtitles out of sync? Why it happens and how to fix it](https://
 ## What it does
 
 1. Looks for subtitles in your languages on OpenSubtitles, which every install has, on Gestdown for TV shows
-   (no key needed, on unless you untick it), and on Titlovi.com, SubDL, SubSource, for Romanian, Subs.ro, for Turkish, AltyaziDB, for Japanese (anime and dramas), Jimaku, and TheSubtitleDB if you add them, each with your own
+   (no key needed, on unless you untick it), and on Titlovi.com, SubDL, SubSource, TheSubtitleDB,
+   Subs.ro (Romanian), AltyaziDB (Turkish) and Jimaku (Japanese: anime and dramas) if you add them, each with your own
    account or key.
 2. Times each one to your video: a fixed gap, a different speed and most different cuts are all handled.
-3. Shows in Stremio's subtitle menu how each subtitle was timed, so you know what you pick.
-4. When none of your languages has a subtitle, translates one with AI (Google Gemini with your own free key,
+3. Shows in the subtitle menu how each subtitle was timed, in apps that show more than the addon's name, so you
+   know what you pick.
+4. When none of your languages has a subtitle, or when it finds that none of the existing subtitles fits your video,
+   translates one with AI (Google Gemini with your own free key,
    DeepL or OpenRouter with your own key, or several in the order you choose).
    More: [free AI subtitles for Stremio](https://subtitlesync.stream/stremio-ai-subtitles)
    ([srpski](https://subtitlesync.stream/sr/prevod-titlova-na-srpski), [português](https://subtitlesync.stream/pt-br/legendas-traduzidas-com-ia), [español](https://subtitlesync.stream/es/subtitulos-con-ia-stremio)).
 
-Chinese is two choices, Simplified (简体中文) and Traditional (繁體中文): each subtitle is put under the one its
-characters are written in, whatever the site filed it under, and Chinese-English ones are marked 中英双语.
+Chinese is two choices, Simplified (简体中文) and Traditional (繁體中文): each subtitle is put under the right
+one, and Chinese-English ones are marked 中英双语.
 
-Prefer a shorter menu? Under Advanced on the setup page, "The subtitle menu" lets you choose one
+Prefer a shorter menu? Under Advanced options in step 4 of the setup page, "The subtitle menu" lets you choose one
 subtitle per language, the best one found, instead of all of them. If it cannot be lined up when
-you pick it, the next best is tried for you, up to three more. Where nothing can be compared with
-your video, all of them are still shown, so you can try another by eye.
+you pick it, the next best is tried for you, up to three more. When none can be timed, up to 3 from
+each site are shown instead, best first, so you can try another by eye.
 
-Two more questions under Advanced:
+Two more questions under Advanced options:
 
 - **Forced subtitles.** "Which lines do you want subtitled?" can be set to only the parts spoken in another
   language and the signs on screen, for watching dubbed. The forced subtitle is timed to your video,
   and shown only when that timing is sure. More: [forced subtitles in Stremio](https://subtitlesync.stream/stremio-forced-subtitles)
   ([srpski](https://subtitlesync.stream/sr/forced-titlovi), [português](https://subtitlesync.stream/pt-br/legendas-forcadas-stremio), [español](https://subtitlesync.stream/es/subtitulos-forzados-stremio)).
 - **Sound descriptions (SDH).** By default, a subtitle made for the deaf and hard of hearing is shown without
-  its sound notes, such as [DOOR CREAKS], and the names in front of lines. Choose "Yes (SDH)" to get those
+  its sound notes, such as [DOOR CREAKS], and the names in front of lines. Choose "Yes (SDH, for the deaf and
+  hard of hearing)" to get those
   subtitles first, as written.
 
 ![What you see in Stremio's subtitle menu](pictures/menu.png)
@@ -93,7 +97,7 @@ Two more questions under Advanced:
 - It needs your own free OpenSubtitles account (an API key and your login).
 - There is nothing to host or install on a computer: you add one link to Stremio, or to the app you watch in.
 - It does not write subtitles of its own: it finds ones people wrote in your language and fixes their timing.
-  Only when none exists in your languages, it also offers one translated by machine from another language
+  When none exists in your languages, or none that fits your video, it also offers one translated by machine from another language
   (opt-in, on step 2 of the setup page).
 - It cannot re-time a subtitle when there is nothing to go by; the menu then says so.
 - It cannot help in an app that does not say which file is playing: every subtitle then comes as uploaded, and the list says so. Only that app's developers can change it. Details: [which apps get synced subtitles](https://subtitlesync.stream/stremio-apps-synced-subtitles).
@@ -102,17 +106,17 @@ Two more questions under Advanced:
 
 Setup takes 5 to 15 minutes on a guided page, in English, Spanish, Serbian or Portuguese (Brazil):
 
-1. Pick your subtitle languages, in order.
+1. Say which app you watch in, and pick your subtitle languages, in order.
 2. Add your OpenSubtitles account: its API key, username and password (required, free).
    Optionally add Titlovi.com (paid: a yearly supporter donation to Titlovi.com), SubDL,
-   SubSource, TheSubtitleDB or, for Romanian, Subs.ro, for Turkish, AltyaziDB and, for Japanese, Jimaku (free, each with its own key),
+   SubSource, TheSubtitleDB, Subs.ro for Romanian, AltyaziDB for Turkish or Jimaku for Japanese (free, each with its own key),
    and a free Gemini key, a DeepL key (a new DeepL account gets 1,000,000 characters once, no card) or an
    OpenRouter key (any AI model, free ones included) for machine translations; with several, choose which
    translates first. Gestdown, for TV shows, needs no key and is on unless you untick it.
 3. Say whether you use a debrid service (this answer is needed; the step says what each
    answer gets). With TorBox or Torrin, paste its API key (the simplest way) or
    your stream addon's link: one of the two is needed to install.
-4. Install in Stremio with one click (or copy the link). Using AIOStreams? You can add it inside
+4. Install the addon, or copy its link. Using AIOStreams? You can add it inside
    AIOStreams instead, with "Add by URL" under Addons; the step lists every click, including
    reinstalling AIOStreams afterwards. Add it in one place only, or every subtitle shows twice.
 5. Set Stremio's default subtitle language, so the top subtitle turns on by itself.

@@ -23,7 +23,7 @@ body:
         - "Before installing: a question"
         - "Step 1: which subtitles (languages)"
         - "Step 2: subtitle sources, keys and logins"
-        - "Step 3: perfect timing"
+        - "Step 3: the best timing"
         - "Step 4: check and install"
         - "Step 5: finish in Stremio"
         - "Changing settings after installing"
@@ -38,7 +38,7 @@ body:
     id: code
     attributes:
       label: Support code, if you have one
-      description: "You get it once installed: in Stremio, Addons > Subtitle Sync > gear (Configure). It is at the top."
+      description: "You get it once installed: in Stremio, Addons > Subtitle Sync > gear (Configure). In Nuvio's phone app: Settings > Content & Discovery > Addons > Subtitle Sync > Configure addon. It is at the top."
       placeholder: 1A2B-3C4D-5E6F
   - type: textarea
     id: question

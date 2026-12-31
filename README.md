@@ -97,7 +97,7 @@ Two more questions under Advanced options:
 - It needs your own free OpenSubtitles account (an API key and your login).
 - There is nothing to host or install on a computer: you add one link to Stremio, or to the app you watch in.
 - It does not write subtitles of its own: it finds ones people wrote in your language and fixes their timing.
-  When none exists in your languages, or none that fits your video, it also offers one translated by machine from another language
+  When none exists in your languages, or none that fits your video, it also offers one translated by AI from another language
   (opt-in, on step 2 of the setup page).
 - It cannot re-time a subtitle when there is nothing to go by; the menu then says so.
 - It cannot help in an app that does not say which file is playing: every subtitle then comes as uploaded, and the list says so. Only that app's developers can change it. Details: [which apps get synced subtitles](https://subtitlesync.stream/stremio-apps-synced-subtitles).
@@ -111,7 +111,7 @@ Setup takes 5 to 15 minutes on a guided page, in English, Spanish, Serbian or Po
    Optionally add Titlovi.com (paid: a yearly supporter donation to Titlovi.com), SubDL,
    SubSource, TheSubtitleDB, Subs.ro for Romanian, AltyaziDB for Turkish or Jimaku for Japanese (free, each with its own key),
    and a free Gemini key, a DeepL key (a new DeepL account gets 1,000,000 characters once, no card) or an
-   OpenRouter key (any AI model, free ones included) for machine translations; with several, choose which
+   OpenRouter key (any AI model, free ones included) for AI translations; with several, choose which
    translates first. Gestdown, for TV shows, needs no key and is on unless you untick it.
 3. Say whether you use a debrid service (this answer is needed; the step says what each
    answer gets). With TorBox or Torrin, paste its API key (the simplest way) or
